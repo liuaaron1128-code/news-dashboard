@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T01:19:57.446Z",
-  "asOf": "2026-12-06",
+  "generatedAt": "2026-12-07T01:34:13.278Z",
+  "asOf": "2026-12-07",
   "source": "Yahoo Finance + FRED",
   "synthesis": {
     "engine": "rule",
@@ -24,7 +24,7 @@
       },
       {
         "theme": "股市與輪動",
-        "text": "近 1 年領先 台股加權 +47.4%、KOSPI +30.1%、AEX +18%；落後 恒生指數 -14.1%、IDX Composite -37.4%。美股由 能源 領軍、通訊服務 墊後。"
+        "text": "近 1 年領先 台股加權 +37.8%、KOSPI +23.9%、AEX +18%；落後 恒生指數 -14.1%、IDX Composite -37.4%。美股由 能源 領軍、通訊服務 墊後。"
       }
     ]
   },
@@ -51,10 +51,10 @@
       "id": "gold",
       "icon": "🥇",
       "title": "黃金近 1 年報酬",
-      "value": "-10.8%",
+      "value": "-9.9%",
       "tag": "回落",
       "tagLevel": "low",
-      "detail": "黃金近 1 年 -10.8%、近 5 年年化 16.3%，常反映通膨與避險情緒。"
+      "detail": "黃金近 1 年 -9.9%、近 5 年年化 16.3%，常反映通膨與避險情緒。"
     }
   ],
   "relativeValue": [
@@ -381,7 +381,7 @@
       "label": "美國 Fed 基準利率 (上限)",
       "value": 4,
       "unit": "%",
-      "note": "更新於 2026-12-05"
+      "note": "更新於 2026-12-06"
     },
     {
       "id": "ecb",
@@ -506,11 +506,11 @@
       "id": "n225",
       "region": "日本",
       "name": "日經 225",
-      "price": 59944.73,
-      "ytd": 15.7,
-      "return1y": 17.5,
-      "cagr3y": 21.7,
-      "cagr5y": 16.5
+      "price": 59660.21,
+      "ytd": 15.1,
+      "return1y": 17.9,
+      "cagr3y": 22,
+      "cagr5y": 16
     },
     {
       "id": "hsi",
@@ -520,7 +520,7 @@
       "ytd": -15.4,
       "return1y": -14.1,
       "cagr3y": 10.2,
-      "cagr5y": -0.9
+      "cagr5y": -1.5
     },
     {
       "id": "ssec",
@@ -530,27 +530,27 @@
       "ytd": -10.1,
       "return1y": -6.6,
       "cagr3y": 6.2,
-      "cagr5y": 0.2
+      "cagr5y": 0.1
     },
     {
       "id": "twii",
       "region": "台灣",
       "name": "台股加權",
-      "price": 40963.46,
-      "ytd": 39.6,
-      "return1y": 47.4,
-      "cagr3y": 33,
-      "cagr5y": 18.3
+      "price": 38993.29,
+      "ytd": 32.9,
+      "return1y": 37.8,
+      "cagr3y": 31.2,
+      "cagr5y": 17
     },
     {
       "id": "kospi",
       "region": "南韓",
       "name": "KOSPI",
-      "price": 5241.55,
-      "ytd": 21.6,
-      "return1y": 30.1,
-      "cagr3y": 27.7,
-      "cagr5y": 12
+      "price": 5148.3,
+      "ytd": 19.5,
+      "return1y": 23.9,
+      "cagr3y": 27.4,
+      "cagr5y": 11.5
     },
     {
       "id": "sensex",
@@ -576,21 +576,21 @@
       "id": "sti",
       "region": "新加坡",
       "name": "STI",
-      "price": 5008.41,
-      "ytd": 7.6,
-      "return1y": 10.4,
-      "cagr3y": 17.5,
-      "cagr5y": 10
+      "price": 4967.44,
+      "ytd": 6.7,
+      "return1y": 10.2,
+      "cagr3y": 17.3,
+      "cagr5y": 9.6
     },
     {
       "id": "asx",
       "region": "澳洲",
       "name": "ASX 200",
-      "price": 9161.9,
-      "ytd": 5,
-      "return1y": 6.3,
-      "cagr3y": 8.7,
-      "cagr5y": 4.8
+      "price": 9156.5,
+      "ytd": 4.9,
+      "return1y": 6.2,
+      "cagr3y": 8.5,
+      "cagr5y": 4.6
     },
     {
       "id": "tsx",
@@ -740,127 +740,127 @@
       "id": "gold",
       "name": "黃金",
       "icon": "🥇",
-      "price": 3783.3,
-      "ytd": -12.6,
-      "return1y": -10.8,
+      "price": 3800.7,
+      "ytd": -12.2,
+      "return1y": -9.9,
       "cagr5y": 16.3
     },
     {
       "id": "silver",
       "name": "白銀",
       "icon": "🥈",
-      "price": 45.683,
-      "ytd": -35.3,
-      "return1y": -19.6,
-      "cagr5y": 15.5
+      "price": 46.38,
+      "ytd": -34.3,
+      "return1y": -19.7,
+      "cagr5y": 15.6
     },
     {
       "id": "copper",
       "name": "銅",
       "icon": "🟤",
-      "price": 5.578,
-      "ytd": -1.1,
-      "return1y": 5.4,
-      "cagr5y": 5.2
+      "price": 5.639,
+      "ytd": 0,
+      "return1y": 5.1,
+      "cagr5y": 5.4
     },
     {
       "id": "wti",
       "name": "WTI 原油",
       "icon": "🛢️",
-      "price": 83.15,
-      "ytd": 45.1,
-      "return1y": 39.3,
-      "cagr5y": 3.7
+      "price": 83.68,
+      "ytd": 46,
+      "return1y": 42.1,
+      "cagr5y": 3
     },
     {
       "id": "brent",
       "name": "Brent 原油",
       "icon": "🛢️",
-      "price": 91.63,
-      "ytd": 50.8,
-      "return1y": 44.8,
-      "cagr5y": 4.6
+      "price": 92.26,
+      "ytd": 51.9,
+      "return1y": 47.6,
+      "cagr5y": 4.1
     },
     {
       "id": "natgas",
       "name": "天然氣",
       "icon": "🔥",
-      "price": 3.584,
-      "ytd": -0.9,
-      "return1y": -29.2,
-      "cagr5y": -0.4
+      "price": 3.506,
+      "ytd": -3.1,
+      "return1y": -28.6,
+      "cagr5y": -1.1
     },
     {
       "id": "btc",
       "name": "比特幣",
       "icon": "₿",
-      "price": 43475.73,
-      "ytd": -51,
-      "return1y": -51.3,
-      "cagr5y": -3
+      "price": 46173.57,
+      "ytd": -48,
+      "return1y": -48.9,
+      "cagr5y": -1.9
     },
     {
       "id": "eth",
       "name": "以太幣",
       "icon": "Ξ",
-      "price": 1346.01,
-      "ytd": -55.1,
-      "return1y": -55.7,
-      "cagr5y": -20.9
+      "price": 1432.4,
+      "ytd": -52.3,
+      "return1y": -53.2,
+      "cagr5y": -19.8
     },
     {
       "id": "dxy",
       "name": "美元指數",
       "icon": "💵",
-      "price": 104.9,
+      "price": 104.93,
       "ytd": 6.6,
-      "return1y": 6,
+      "return1y": 5.9,
       "cagr5y": 1.7
     },
     {
       "id": "eurusd",
       "name": "歐元/美元",
       "icon": "🇪🇺",
-      "price": 1.0813,
-      "ytd": -8,
-      "return1y": -7.3,
-      "cagr5y": -0.9
+      "price": 1.0826,
+      "ytd": -7.9,
+      "return1y": -7,
+      "cagr5y": -0.8
     },
     {
       "id": "usdjpy",
       "name": "美元/日圓",
       "icon": "🇯🇵",
-      "price": 160.93,
+      "price": 160.89,
       "ytd": 2.7,
-      "return1y": 3.8,
-      "cagr5y": 7.3
+      "return1y": 3.6,
+      "cagr5y": 7.2
     },
     {
       "id": "gbpusd",
       "name": "英鎊/美元",
       "icon": "🇬🇧",
-      "price": 1.2988,
+      "price": 1.2982,
       "ytd": -3.6,
-      "return1y": -2.5,
+      "return1y": -2.6,
       "cagr5y": -0.4
     },
     {
       "id": "usdcny",
       "name": "美元/人民幣",
       "icon": "🇨🇳",
-      "price": 6.6548,
-      "ytd": -4.9,
-      "return1y": -5.9,
+      "price": 6.6662,
+      "ytd": -4.7,
+      "return1y": -5.7,
       "cagr5y": 0.9
     },
     {
       "id": "usdtwd",
       "name": "美元/台幣",
       "icon": "🇹🇼",
-      "price": 32.918,
-      "ytd": 5.2,
-      "return1y": 5.1,
-      "cagr5y": 3.5
+      "price": 33.025,
+      "ytd": 5.5,
+      "return1y": 5.6,
+      "cagr5y": 3.6
     }
   ]
 }
