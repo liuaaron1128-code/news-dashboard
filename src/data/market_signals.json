@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T10:20:48.202Z",
-  "asOf": "2026-12-12",
+  "generatedAt": "2026-12-13T08:17:42.473Z",
+  "asOf": "2026-12-13",
   "source": "Yahoo Finance + FRED",
   "synthesis": {
     "engine": "rule",
@@ -381,7 +381,7 @@
       "label": "美國 Fed 基準利率 (上限)",
       "value": 4.25,
       "unit": "%",
-      "note": "更新於 2026-12-11"
+      "note": "更新於 2026-12-12"
     },
     {
       "id": "ecb",
@@ -749,19 +749,19 @@
       "id": "silver",
       "name": "白銀",
       "icon": "🥈",
-      "price": 43.292,
-      "ytd": -38.6,
-      "return1y": -32.3,
-      "cagr5y": 14.2
+      "price": 43.682,
+      "ytd": -38.1,
+      "return1y": -31.7,
+      "cagr5y": 14.4
     },
     {
       "id": "copper",
       "name": "銅",
       "icon": "🟤",
-      "price": 5.389,
-      "ytd": -4.5,
-      "return1y": -0.7,
-      "cagr5y": 4.7
+      "price": 5.464,
+      "ytd": -3.1,
+      "return1y": 0.7,
+      "cagr5y": 5
     },
     {
       "id": "wti",
@@ -776,10 +776,10 @@
       "id": "brent",
       "name": "Brent 原油",
       "icon": "🛢️",
-      "price": 84.77,
-      "ytd": 39.5,
-      "return1y": 38.3,
-      "cagr5y": 2.6
+      "price": 83.04,
+      "ytd": 36.7,
+      "return1y": 35.5,
+      "cagr5y": 2.2
     },
     {
       "id": "natgas",
@@ -794,19 +794,19 @@
       "id": "btc",
       "name": "比特幣",
       "icon": "₿",
-      "price": 47672.25,
-      "ytd": -46.3,
-      "return1y": -47.2,
-      "cagr5y": -1
+      "price": 48509.07,
+      "ytd": -45.3,
+      "return1y": -46.3,
+      "cagr5y": 0.7
     },
     {
       "id": "eth",
       "name": "以太幣",
       "icon": "Ξ",
-      "price": 1461.76,
-      "ytd": -51.3,
-      "return1y": -52.6,
-      "cagr5y": -18.8
+      "price": 1489.01,
+      "ytd": -50.4,
+      "return1y": -52.2,
+      "cagr5y": -17
     },
     {
       "id": "dxy",
@@ -839,9 +839,9 @@
       "id": "gbpusd",
       "name": "英鎊/美元",
       "icon": "🇬🇧",
-      "price": 1.2908,
-      "ytd": -4.2,
-      "return1y": -3.6,
+      "price": 1.2918,
+      "ytd": -4.1,
+      "return1y": -3.5,
       "cagr5y": -0.5
     },
     {
