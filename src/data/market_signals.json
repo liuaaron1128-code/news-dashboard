@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T08:17:42.473Z",
-  "asOf": "2026-12-13",
+  "generatedAt": "2026-12-14T08:48:36.791Z",
+  "asOf": "2026-12-14",
   "source": "Yahoo Finance + FRED",
   "synthesis": {
     "engine": "rule",
@@ -20,11 +20,11 @@
       },
       {
         "theme": "風險胃納",
-        "text": "VIX 23.25（偏緊張）、高收益債利差 3.76%（偏高）、金融壓力 -0.45 → 風險指標升溫，留意。"
+        "text": "VIX 22.89（偏緊張）、高收益債利差 3.76%（偏高）、金融壓力 -0.45 → 風險指標升溫，留意。"
       },
       {
         "theme": "股市與輪動",
-        "text": "近 1 年領先 台股加權 +31.4%、KOSPI +23.2%、AEX +16.4%；落後 恒生指數 -12.9%、IDX Composite -39.7%。美股由 能源 領軍、通訊服務 墊後。"
+        "text": "近 1 年領先 台股加權 +32.9%、KOSPI +25.4%、AEX +17%；落後 恒生指數 -12.9%、IDX Composite -40%。美股由 能源 領軍、通訊服務 墊後。"
       }
     ]
   },
@@ -51,10 +51,10 @@
       "id": "gold",
       "icon": "🥇",
       "title": "黃金近 1 年報酬",
-      "value": "-13.2%",
+      "value": "-14.4%",
       "tag": "回落",
       "tagLevel": "low",
-      "detail": "黃金近 1 年 -13.2%、近 5 年年化 15.9%，常反映通膨與避險情緒。"
+      "detail": "黃金近 1 年 -14.4%、近 5 年年化 15.9%，常反映通膨與避險情緒。"
     }
   ],
   "relativeValue": [
@@ -117,7 +117,7 @@
     {
       "id": "vix",
       "label": "VIX 波動率指數",
-      "value": 23.25,
+      "value": 22.89,
       "unit": "",
       "signal": "偏高",
       "signalLevel": "high",
@@ -381,7 +381,7 @@
       "label": "美國 Fed 基準利率 (上限)",
       "value": 4.25,
       "unit": "%",
-      "note": "更新於 2026-12-12"
+      "note": "更新於 2026-12-13"
     },
     {
       "id": "ecb",
@@ -436,161 +436,161 @@
       "id": "sx5e",
       "region": "歐元區",
       "name": "Euro Stoxx 50",
-      "price": 6075.43,
+      "price": 6080.17,
       "ytd": 2.6,
-      "return1y": 5.6,
+      "return1y": 5.7,
       "cagr3y": 10.2,
-      "cagr5y": 7.7
+      "cagr5y": 8
     },
     {
       "id": "dax",
       "region": "德國",
       "name": "DAX",
-      "price": 25315.6,
+      "price": 25329.38,
       "ytd": 3.2,
-      "return1y": 4.2,
-      "cagr3y": 14.7,
-      "cagr5y": 10.1
+      "return1y": 4.5,
+      "cagr3y": 14.8,
+      "cagr5y": 10.4
     },
     {
       "id": "ftse",
       "region": "英國",
       "name": "FTSE 100",
-      "price": 10790.9,
+      "price": 10782.04,
       "ytd": 8.4,
-      "return1y": 11.2,
-      "cagr3y": 12.7,
-      "cagr5y": 8.3
+      "return1y": 10.6,
+      "cagr3y": 12.1,
+      "cagr5y": 8.4
     },
     {
       "id": "cac",
       "region": "法國",
       "name": "CAC 40",
-      "price": 8230.29,
-      "ytd": 0.4,
-      "return1y": 1.8,
-      "cagr3y": 2.9,
-      "cagr5y": 3.5
+      "price": 8239.73,
+      "ytd": 0.5,
+      "return1y": 1.4,
+      "cagr3y": 2.8,
+      "cagr5y": 3.6
     },
     {
       "id": "ibex",
       "region": "西班牙",
       "name": "IBEX 35",
-      "price": 19042.4,
-      "ytd": 8.9,
-      "return1y": 12.8,
-      "cagr3y": 23.1,
-      "cagr5y": 18
+      "price": 19038.9,
+      "ytd": 8.8,
+      "return1y": 11.7,
+      "cagr3y": 23.2,
+      "cagr5y": 17.8
     },
     {
       "id": "aex",
       "region": "荷蘭",
       "name": "AEX",
-      "price": 1101.97,
-      "ytd": 13.9,
-      "return1y": 16.4,
+      "price": 1106.6,
+      "ytd": 14.4,
+      "return1y": 17,
       "cagr3y": 11.9,
-      "cagr5y": 7.1
+      "cagr5y": 7.4
     },
     {
       "id": "smi",
       "region": "瑞士",
       "name": "SMI",
-      "price": 14868.78,
-      "ytd": 12.2,
-      "return1y": 15.2,
-      "cagr3y": 10.1,
-      "cagr5y": 3.4
+      "price": 14889.62,
+      "ytd": 12.4,
+      "return1y": 14.2,
+      "cagr3y": 9.9,
+      "cagr5y": 3.7
     },
     {
       "id": "n225",
       "region": "日本",
       "name": "日經 225",
-      "price": 57564.61,
-      "ytd": 11.1,
-      "return1y": 14.8,
-      "cagr3y": 20.6,
-      "cagr5y": 15
+      "price": 58683.56,
+      "ytd": 13.2,
+      "return1y": 17,
+      "cagr3y": 21.5,
+      "cagr5y": 15.6
     },
     {
       "id": "hsi",
       "region": "香港",
       "name": "恒生指數",
-      "price": 22227.41,
-      "ytd": -15.6,
+      "price": 22332.37,
+      "ytd": -15.2,
       "return1y": -12.9,
-      "cagr3y": 11.1,
-      "cagr5y": -1.5
+      "cagr3y": 10.8,
+      "cagr5y": -1.1
     },
     {
       "id": "ssec",
       "region": "中國",
       "name": "上證綜指",
-      "price": 3629.1,
-      "ytd": -9.8,
-      "return1y": -6.3,
-      "cagr3y": 6.7,
-      "cagr5y": -0.3
+      "price": 3632.58,
+      "ytd": -9.7,
+      "return1y": -6.1,
+      "cagr3y": 7.1,
+      "cagr5y": -0.2
     },
     {
       "id": "twii",
       "region": "台灣",
       "name": "台股加權",
-      "price": 36814.39,
-      "ytd": 25.4,
-      "return1y": 31.4,
-      "cagr3y": 28.3,
-      "cagr5y": 15.7
+      "price": 37028.17,
+      "ytd": 26.2,
+      "return1y": 32.9,
+      "cagr3y": 28,
+      "cagr5y": 16
     },
     {
       "id": "kospi",
       "region": "南韓",
       "name": "KOSPI",
-      "price": 5064.32,
-      "ytd": 17.5,
-      "return1y": 23.2,
-      "cagr3y": 26.1,
-      "cagr5y": 11
+      "price": 5131.24,
+      "ytd": 19.1,
+      "return1y": 25.4,
+      "cagr3y": 26.3,
+      "cagr5y": 11.4
     },
     {
       "id": "sensex",
       "region": "印度",
       "name": "Sensex",
-      "price": 84605.19,
-      "ytd": -0.7,
-      "return1y": -0.3,
-      "cagr3y": 6.6,
+      "price": 84373.69,
+      "ytd": -1,
+      "return1y": -1,
+      "cagr3y": 6.2,
       "cagr5y": 7.7
     },
     {
       "id": "jkse",
       "region": "印尼",
       "name": "IDX Composite",
-      "price": 5194.49,
-      "ytd": -40.6,
-      "return1y": -39.7,
-      "cagr3y": -9.8,
-      "cagr5y": -4.9
+      "price": 5187.17,
+      "ytd": -40.7,
+      "return1y": -40,
+      "cagr3y": -10.3,
+      "cagr5y": -4.7
     },
     {
       "id": "sti",
       "region": "新加坡",
       "name": "STI",
-      "price": 4777.29,
-      "ytd": 2.6,
-      "return1y": 5.7,
-      "cagr3y": 15.6,
-      "cagr5y": 8.9
+      "price": 4816.79,
+      "ytd": 3.5,
+      "return1y": 5,
+      "cagr3y": 15.5,
+      "cagr5y": 9.1
     },
     {
       "id": "asx",
       "region": "澳洲",
       "name": "ASX 200",
-      "price": 8874.8,
-      "ytd": 1.7,
-      "return1y": 3.3,
-      "cagr3y": 7.2,
-      "cagr5y": 3.8
+      "price": 8865.7,
+      "ytd": 1.6,
+      "return1y": 2.7,
+      "cagr3y": 6.3,
+      "cagr5y": 3.7
     },
     {
       "id": "tsx",
@@ -740,126 +740,126 @@
       "id": "gold",
       "name": "黃金",
       "icon": "🥇",
-      "price": 3743.7,
-      "ytd": -13.5,
-      "return1y": -13.2,
+      "price": 3711.1,
+      "ytd": -14.3,
+      "return1y": -14.4,
       "cagr5y": 15.9
     },
     {
       "id": "silver",
       "name": "白銀",
       "icon": "🥈",
-      "price": 43.682,
-      "ytd": -38.1,
-      "return1y": -31.7,
+      "price": 42.845,
+      "ytd": -39.3,
+      "return1y": -31.9,
       "cagr5y": 14.4
     },
     {
       "id": "copper",
       "name": "銅",
       "icon": "🟤",
-      "price": 5.464,
-      "ytd": -3.1,
-      "return1y": 0.7,
-      "cagr5y": 5
+      "price": 5.404,
+      "ytd": -4.2,
+      "return1y": 1.2,
+      "cagr5y": 4.9
     },
     {
       "id": "wti",
       "name": "WTI 原油",
       "icon": "🛢️",
-      "price": 77.2,
-      "ytd": 34.7,
-      "return1y": 34,
-      "cagr5y": 1.6
+      "price": 77.92,
+      "ytd": 35.9,
+      "return1y": 37.1,
+      "cagr5y": 2
     },
     {
       "id": "brent",
       "name": "Brent 原油",
       "icon": "🛢️",
-      "price": 83.04,
-      "ytd": 36.7,
-      "return1y": 35.5,
-      "cagr5y": 2.2
+      "price": 83.82,
+      "ytd": 38,
+      "return1y": 38.4,
+      "cagr5y": 2.6
     },
     {
       "id": "natgas",
       "name": "天然氣",
       "icon": "🔥",
-      "price": 3.971,
-      "ytd": 9.8,
-      "return1y": -6.1,
+      "price": 3.921,
+      "ytd": 8.4,
+      "return1y": -2.3,
       "cagr5y": 0.9
     },
     {
       "id": "btc",
       "name": "比特幣",
       "icon": "₿",
-      "price": 48509.07,
-      "ytd": -45.3,
-      "return1y": -46.3,
-      "cagr5y": 0.7
+      "price": 46907.94,
+      "ytd": -47.1,
+      "return1y": -46.8,
+      "cagr5y": 0.1
     },
     {
       "id": "eth",
       "name": "以太幣",
       "icon": "Ξ",
-      "price": 1489.01,
-      "ytd": -50.4,
-      "return1y": -52.2,
+      "price": 1472.4,
+      "ytd": -50.9,
+      "return1y": -51.9,
       "cagr5y": -17
     },
     {
       "id": "dxy",
       "name": "美元指數",
       "icon": "💵",
-      "price": 105.51,
-      "ytd": 7.2,
-      "return1y": 7.3,
+      "price": 105.65,
+      "ytd": 7.3,
+      "return1y": 7.6,
       "cagr5y": 1.8
     },
     {
       "id": "eurusd",
       "name": "歐元/美元",
       "icon": "🇪🇺",
-      "price": 1.0762,
+      "price": 1.0768,
       "ytd": -8.4,
-      "return1y": -8,
-      "cagr5y": -1
+      "return1y": -8.3,
+      "cagr5y": -0.9
     },
     {
       "id": "usdjpy",
       "name": "美元/日圓",
       "icon": "🇯🇵",
-      "price": 161.56,
-      "ytd": 3.1,
-      "return1y": 3.7,
+      "price": 161.79,
+      "ytd": 3.2,
+      "return1y": 3.8,
       "cagr5y": 7.3
     },
     {
       "id": "gbpusd",
       "name": "英鎊/美元",
       "icon": "🇬🇧",
-      "price": 1.2918,
-      "ytd": -4.1,
-      "return1y": -3.5,
+      "price": 1.289,
+      "ytd": -4.3,
+      "return1y": -3.6,
       "cagr5y": -0.5
     },
     {
       "id": "usdcny",
       "name": "美元/人民幣",
       "icon": "🇨🇳",
-      "price": 6.6762,
-      "ytd": -4.6,
-      "return1y": -5.4,
+      "price": 6.678,
+      "ytd": -4.5,
+      "return1y": -5.3,
       "cagr5y": 1
     },
     {
       "id": "usdtwd",
       "name": "美元/台幣",
       "icon": "🇹🇼",
-      "price": 33.0366,
-      "ytd": 5.5,
-      "return1y": 6.3,
+      "price": 33.073,
+      "ytd": 5.7,
+      "return1y": 5.6,
       "cagr5y": 3.6
     }
   ]
