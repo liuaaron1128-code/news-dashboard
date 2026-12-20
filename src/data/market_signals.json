@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T22:38:44.496Z",
-  "asOf": "2026-12-19",
+  "generatedAt": "2026-12-20T22:56:49.172Z",
+  "asOf": "2026-12-20",
   "source": "Yahoo Finance + FRED",
   "synthesis": {
     "engine": "rule",
@@ -381,7 +381,7 @@
       "label": "美國 Fed 基準利率 (上限)",
       "value": 4.25,
       "unit": "%",
-      "note": "更新於 2026-12-19"
+      "note": "更新於 2026-12-20"
     },
     {
       "id": "ecb",
@@ -749,37 +749,37 @@
       "id": "silver",
       "name": "白銀",
       "icon": "🥈",
-      "price": 42.746,
-      "ytd": -39.4,
-      "return1y": -33.8,
-      "cagr5y": 13.9
+      "price": 43.139,
+      "ytd": -38.9,
+      "return1y": -33.2,
+      "cagr5y": 14.1
     },
     {
       "id": "copper",
       "name": "銅",
       "icon": "🟤",
-      "price": 5.383,
-      "ytd": -4.6,
-      "return1y": 0.3,
-      "cagr5y": 4.7
+      "price": 5.45,
+      "ytd": -3.4,
+      "return1y": 1.6,
+      "cagr5y": 4.9
     },
     {
       "id": "wti",
       "name": "WTI 原油",
       "icon": "🛢️",
-      "price": 81.25,
-      "ytd": 41.7,
-      "return1y": 44.7,
-      "cagr5y": 3.6
+      "price": 80.69,
+      "ytd": 40.8,
+      "return1y": 43.7,
+      "cagr5y": 3.4
     },
     {
       "id": "brent",
       "name": "Brent 原油",
       "icon": "🛢️",
-      "price": 90.02,
-      "ytd": 48.2,
-      "return1y": 50.5,
-      "cagr5y": 4.7
+      "price": 87.8,
+      "ytd": 44.5,
+      "return1y": 46.8,
+      "cagr5y": 4.2
     },
     {
       "id": "natgas",
@@ -794,45 +794,45 @@
       "id": "btc",
       "name": "比特幣",
       "icon": "₿",
-      "price": 47100,
-      "ytd": -46.9,
-      "return1y": -46.5,
-      "cagr5y": 0.2
+      "price": 45930.42,
+      "ytd": -48.2,
+      "return1y": -48,
+      "cagr5y": -0.4
     },
     {
       "id": "eth",
       "name": "以太幣",
       "icon": "Ξ",
-      "price": 1559.11,
-      "ytd": -48,
-      "return1y": -47.6,
-      "cagr5y": -16.9
+      "price": 1524.19,
+      "ytd": -49.2,
+      "return1y": -48.8,
+      "cagr5y": -17.3
     },
     {
       "id": "dxy",
       "name": "美元指數",
       "icon": "💵",
-      "price": 106.29,
-      "ytd": 8,
+      "price": 106.44,
+      "ytd": 8.1,
       "return1y": 8,
-      "cagr5y": 1.9
+      "cagr5y": 2
     },
     {
       "id": "eurusd",
       "name": "歐元/美元",
       "icon": "🇪🇺",
-      "price": 1.0669,
-      "ytd": -9.2,
-      "return1y": -9,
-      "cagr5y": -1
+      "price": 1.0676,
+      "ytd": -9.1,
+      "return1y": -8.8,
+      "cagr5y": -1.1
     },
     {
       "id": "usdjpy",
       "name": "美元/日圓",
       "icon": "🇯🇵",
-      "price": 161.5,
-      "ytd": 3,
-      "return1y": 3.9,
+      "price": 161.72,
+      "ytd": 3.2,
+      "return1y": 2.6,
       "cagr5y": 7.3
     },
     {
@@ -841,7 +841,7 @@
       "icon": "🇬🇧",
       "price": 1.2772,
       "ytd": -5.2,
-      "return1y": -4.6,
+      "return1y": -4.5,
       "cagr5y": -0.7
     },
     {
@@ -857,9 +857,9 @@
       "id": "usdtwd",
       "name": "美元/台幣",
       "icon": "🇹🇼",
-      "price": 33.071,
-      "ytd": 5.6,
-      "return1y": 4.9,
+      "price": 33.084,
+      "ytd": 5.7,
+      "return1y": 5,
       "cagr5y": 3.5
     }
   ]
