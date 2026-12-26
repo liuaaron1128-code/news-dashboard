@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T23:37:28.248Z",
-  "asOf": "2026-12-25",
+  "generatedAt": "2026-12-26T23:13:31.436Z",
+  "asOf": "2026-12-26",
   "source": "Yahoo Finance + FRED",
   "synthesis": {
     "engine": "rule",
@@ -381,7 +381,7 @@
       "label": "美國 Fed 基準利率 (上限)",
       "value": 4.25,
       "unit": "%",
-      "note": "更新於 2026-12-25"
+      "note": "更新於 2026-12-26"
     },
     {
       "id": "ecb",
@@ -506,11 +506,11 @@
       "id": "n225",
       "region": "日本",
       "name": "日經 225",
-      "price": 60615.39,
-      "ytd": 16.9,
-      "return1y": 20.4,
-      "cagr3y": 22.2,
-      "cagr5y": 16.1
+      "price": 60245.04,
+      "ytd": 16.2,
+      "return1y": 19.5,
+      "cagr3y": 21.9,
+      "cagr5y": 16
     },
     {
       "id": "hsi",
@@ -526,11 +526,11 @@
       "id": "ssec",
       "region": "中國",
       "name": "上證綜指",
-      "price": 3583.72,
-      "ytd": -10.9,
-      "return1y": -9.1,
-      "cagr3y": 7.1,
-      "cagr5y": -0.2
+      "price": 3557.74,
+      "ytd": -11.6,
+      "return1y": -10.1,
+      "cagr3y": 6.8,
+      "cagr5y": -0.3
     },
     {
       "id": "twii",
@@ -794,18 +794,18 @@
       "id": "btc",
       "name": "比特幣",
       "icon": "₿",
-      "price": 49844.5,
-      "ytd": -43.8,
-      "return1y": -42.9,
-      "cagr5y": -0.2
+      "price": 49276.42,
+      "ytd": -44.5,
+      "return1y": -43.6,
+      "cagr5y": -0.6
     },
     {
       "id": "eth",
       "name": "以太幣",
       "icon": "Ξ",
-      "price": 1586.8,
-      "ytd": -47.1,
-      "return1y": -45.4,
+      "price": 1575.04,
+      "ytd": -47.5,
+      "return1y": -46.2,
       "cagr5y": -17.3
     },
     {
@@ -821,16 +821,16 @@
       "id": "eurusd",
       "name": "歐元/美元",
       "icon": "🇪🇺",
-      "price": 1.0704,
-      "ytd": -8.9,
-      "return1y": -9.3,
-      "cagr5y": -1.1
+      "price": 1.0675,
+      "ytd": -9.2,
+      "return1y": -9.5,
+      "cagr5y": -1.2
     },
     {
       "id": "usdjpy",
       "name": "美元/日圓",
       "icon": "🇯🇵",
-      "price": 161.8,
+      "price": 161.81,
       "ytd": 3.2,
       "return1y": 3.6,
       "cagr5y": 7.2
@@ -859,7 +859,7 @@
       "icon": "🇹🇼",
       "price": 32.983,
       "ytd": 5.4,
-      "return1y": 4.7,
+      "return1y": 4.5,
       "cagr5y": 3.6
     }
   ]
