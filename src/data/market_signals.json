@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T23:13:31.436Z",
-  "asOf": "2026-12-26",
+  "generatedAt": "2026-12-27T23:23:03.596Z",
+  "asOf": "2026-12-27",
   "source": "Yahoo Finance + FRED",
   "synthesis": {
     "engine": "rule",
@@ -51,10 +51,10 @@
       "id": "gold",
       "icon": "🥇",
       "title": "黃金近 1 年報酬",
-      "value": "-19%",
+      "value": "-16.1%",
       "tag": "回落",
       "tagLevel": "low",
-      "detail": "黃金近 1 年 -19%、近 5 年年化 15.1%，常反映通膨與避險情緒。"
+      "detail": "黃金近 1 年 -16.1%、近 5 年年化 15%，常反映通膨與避險情緒。"
     }
   ],
   "relativeValue": [
@@ -381,7 +381,7 @@
       "label": "美國 Fed 基準利率 (上限)",
       "value": 4.25,
       "unit": "%",
-      "note": "更新於 2026-12-26"
+      "note": "更新於 2026-12-27"
     },
     {
       "id": "ecb",
@@ -740,109 +740,109 @@
       "id": "gold",
       "name": "黃金",
       "icon": "🥇",
-      "price": 3646.7,
+      "price": 3646.4,
       "ytd": -15.8,
-      "return1y": -19,
-      "cagr5y": 15.1
+      "return1y": -16.1,
+      "cagr5y": 15
     },
     {
       "id": "silver",
       "name": "白銀",
       "icon": "🥈",
-      "price": 42.424,
-      "ytd": -39.9,
-      "return1y": -40.3,
-      "cagr5y": 13
+      "price": 42.815,
+      "ytd": -39.3,
+      "return1y": -38.7,
+      "cagr5y": 13.1
     },
     {
       "id": "copper",
       "name": "銅",
       "icon": "🟤",
-      "price": 5.455,
-      "ytd": -3.3,
-      "return1y": -0.8,
-      "cagr5y": 4.1
+      "price": 5.552,
+      "ytd": -1.6,
+      "return1y": 1.1,
+      "cagr5y": 4.7
     },
     {
       "id": "wti",
       "name": "WTI 原油",
       "icon": "🛢️",
-      "price": 80.93,
-      "ytd": 41.2,
-      "return1y": 38.7,
-      "cagr5y": 1.4
+      "price": 80.45,
+      "ytd": 40.4,
+      "return1y": 38.5,
+      "cagr5y": 1.1
     },
     {
       "id": "brent",
       "name": "Brent 原油",
       "icon": "🛢️",
-      "price": 90.8,
-      "ytd": 49.5,
-      "return1y": 45.9,
-      "cagr5y": 2.9
+      "price": 87.78,
+      "ytd": 44.5,
+      "return1y": 41.7,
+      "cagr5y": 2.1
     },
     {
       "id": "natgas",
       "name": "天然氣",
       "icon": "🔥",
-      "price": 3.444,
-      "ytd": -4.8,
-      "return1y": -18.8,
-      "cagr5y": -3.2
+      "price": 2.99,
+      "ytd": -17.4,
+      "return1y": -36.2,
+      "cagr5y": -5.9
     },
     {
       "id": "btc",
       "name": "比特幣",
       "icon": "₿",
-      "price": 49276.42,
-      "ytd": -44.5,
-      "return1y": -43.6,
+      "price": 49068.78,
+      "ytd": -44.7,
+      "return1y": -44.1,
       "cagr5y": -0.6
     },
     {
       "id": "eth",
       "name": "以太幣",
       "icon": "Ξ",
-      "price": 1575.04,
-      "ytd": -47.5,
-      "return1y": -46.2,
-      "cagr5y": -17.3
+      "price": 1569.85,
+      "ytd": -47.7,
+      "return1y": -46.7,
+      "cagr5y": -17.2
     },
     {
       "id": "dxy",
       "name": "美元指數",
       "icon": "💵",
-      "price": 106.06,
-      "ytd": 7.8,
-      "return1y": 8.2,
+      "price": 106.15,
+      "ytd": 7.9,
+      "return1y": 8.3,
       "cagr5y": 2
     },
     {
       "id": "eurusd",
       "name": "歐元/美元",
       "icon": "🇪🇺",
-      "price": 1.0675,
-      "ytd": -9.2,
-      "return1y": -9.5,
-      "cagr5y": -1.2
+      "price": 1.0701,
+      "ytd": -8.9,
+      "return1y": -9.1,
+      "cagr5y": -1.1
     },
     {
       "id": "usdjpy",
       "name": "美元/日圓",
       "icon": "🇯🇵",
-      "price": 161.81,
-      "ytd": 3.2,
-      "return1y": 3.6,
-      "cagr5y": 7.2
+      "price": 161.94,
+      "ytd": 3.3,
+      "return1y": 3.5,
+      "cagr5y": 7.1
     },
     {
       "id": "gbpusd",
       "name": "英鎊/美元",
       "icon": "🇬🇧",
-      "price": 1.2796,
-      "ytd": -5,
+      "price": 1.2785,
+      "ytd": -5.1,
       "return1y": -5.3,
-      "cagr5y": -0.9
+      "cagr5y": -1
     },
     {
       "id": "usdcny",
@@ -857,9 +857,9 @@
       "id": "usdtwd",
       "name": "美元/台幣",
       "icon": "🇹🇼",
-      "price": 32.983,
+      "price": 32.987,
       "ytd": 5.4,
-      "return1y": 4.5,
+      "return1y": 5.1,
       "cagr5y": 3.6
     }
   ]
